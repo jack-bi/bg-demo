@@ -33,6 +33,12 @@ body header .header-container .logo {
 body header .header-container .logo img {
   vertical-align: middle;
 }
+body header .header-container .header-icon {
+  width: auto;
+  height: 3.5rem;
+  margin-left: 1rem;
+  align-self: center;
+}
 body header .header-container .nav-ham {
   display: none;
 }
